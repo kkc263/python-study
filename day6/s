@@ -1,0 +1,18 @@
+# ufn3.py
+def dis_price(price,rate)
+    discount=price*(rate/100)
+    final_price=price-discount
+    return final_price
+
+
+
+
+#a상품: 10000원 할인율 :10
+price_a=dis_price(10000,10)#dis_price함수명
+print(f"a상품은 {price_a}입니다") #할인금액을 뺸 금액 출력
+
+#b상품: 50000원 할인율 :20
+price_a=dis_price(50000,20)#dis_price함수명
+print(f"b상품은 {price_b}입니다")
+
+
